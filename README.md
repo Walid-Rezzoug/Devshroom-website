@@ -34,7 +34,3 @@ I was responsible for:
 - Ensuring clean layout, structure, and interaction
 - Leaving room for dynamic content (e.g., modal descriptions, form actions)
 
----
-
-[![View Project](https://img.shields.io/badge/View-Project-blue?style=for-the-badge)](https://github.com/Walid-Rezzoug/Devshroom-website)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://walid-rezzoug.github.io/Devshroom-website/) <!-- Si vous avez une démo en ligne -->
