@@ -1,4 +1,23 @@
+# Devshroom-website
 
+This project is a simple and clean frontend website built for the Devshroom university tech club. It was developed as part of a summer project that lasted only 3 days, with the goal of quickly delivering a functional and polished frontend.
+
+My role in this project was focused solely on building the frontend using HTML, CSS, and JavaScript. The backend and content sections were left for the club to complete later.
+
+🛠️ **Note:** The club will complete the missing content sections such as workshop descriptions.
+
+## 📌 Features
+- Responsive, scroll-based landing layout
+- Sections:
+  - Home
+  - About Us
+  - Workshops (with pop-up modals)
+  - Contact Form
+  - Social media integration (Instagram, YouTube, GitHub, Telegram, Discord)
+- Smooth styling with custom themes and hover effects
+- Fully written in pure HTML, CSS, and JS (no frameworks)
+
+## 📁 Project Structure
 ## ✨ Tech Stack
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
